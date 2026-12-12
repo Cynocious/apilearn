@@ -46,3 +46,4 @@ run:
 
 clean:
 	-docker rmi $(IMAGE):latest
+ 
