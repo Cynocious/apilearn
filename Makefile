@@ -13,7 +13,7 @@ SHELL := cmd.exe
 
 VERSION := $(shell node scripts/version.cjs)
 IMAGE := $(REGISTRY)/$(SERVICE_NAME)
-
+ 
 build:
 	gcloud builds submit \
 		--config deploy/cloudbuild.yaml \
